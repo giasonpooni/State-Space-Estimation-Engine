@@ -1,4 +1,4 @@
-# Notations Inference Schematics Engine (NISE)
+# State-Space Estimation Engine
 
 **Constructs query-specific computational schematics linking evidence, entities, geometry, models, constraints, state variables, uncertainty, and available instruments for physical-system investigation.**
 
